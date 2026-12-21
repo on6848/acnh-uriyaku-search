@@ -5,7 +5,7 @@
 **公開ページとリンク**
 
 <!-- readme-links:start -->
-- サイト：[https://on6848.github.io/acnh-uriyaku-search/](https://on6848.github.io/acnh-uriyaku-search/)
+- サイト：[あつ森 売値サーチ](https://on6848.github.io/acnh-uriyaku-search/)
 <!-- readme-links:end -->
 
 **公開ページ：https://on6848.github.io/acnh-uriyaku-search/**
