@@ -21,6 +21,21 @@
 
 ## 使った技術
 
+```mermaid
+flowchart LR
+  npm["npm パッケージ<br>animal-crossing"]
+  subgraph gh["GitHub Pages"]
+    html["5 ページの HTML・CSS<br>データを埋め込み"]
+    pwa["Web App Manifest<br>Service Worker"]
+  end
+  subgraph br["スマホ・PC のブラウザ"]
+    js["検索・絞り込み・並べ替え<br>JavaScript"] <--> ls[("localStorage<br>化石の収集状況")]
+    home["ホーム画面に追加<br>PWA"]
+  end
+  npm -- "DIY・衣装・家具の売値" --> html --> js
+  pwa --> home
+```
+
 | 技術 | 用途 |
 |---|---|
 | HTML・CSS・JavaScript | 5 ページの画面、検索・絞り込み・並べ替え（外部ライブラリなし） |
