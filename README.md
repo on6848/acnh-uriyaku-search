@@ -2,6 +2,12 @@
 
 『あつまれ どうぶつの森』のアイテム 5,402 件について、売値と入手方法を調べる検索サイトである。
 
+**公開ページとリンク**
+
+<!-- readme-links:start -->
+- サイト：[https://on6848.github.io/acnh-uriyaku-search/](https://on6848.github.io/acnh-uriyaku-search/)
+<!-- readme-links:end -->
+
 **公開ページ：https://on6848.github.io/acnh-uriyaku-search/**
 
 ![生き物ページ](og.png)
